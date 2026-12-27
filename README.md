@@ -122,6 +122,13 @@ More about me: **[Who is Yunes Al-Shrmani?](https://yunes.dev/about/)**
 
 ## 🔷 Featured Work
 
+### 🌐 Web Platforms
+
+| Platform | What it does | Links |
+|---------|--------|--------|
+| **BOTikk** | Sells and supports customers through WhatsApp, Instagram, Facebook and Telegram. AI replies, creates orders and sends payment links. | [Website](https://botikk.com/) · [Details](https://yunes.dev/projects/botikk/) |
+| **Yo Logistic** | Runs delivery companies: riders, vehicles, live tracking and payments. Used by 10 companies so far, each with 300+ riders. | [Website](https://meta-code-ye.com/) · [Details](https://yunes.dev/projects/yo-logistic/) |
+
 ### 📲 Applications on App Store
 
 | Application | Icon | Link |
