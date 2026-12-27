@@ -13,7 +13,7 @@ yunes.dev | yunesdev | Yunes Alshrmani | مطور موبايل
 </div>
 <div align="center">
   
-# مرحباً، أنا يونس الشرماني 👋
+# مرحباً، أنا يونس الشرماني (Yunes Al-Shrmani) 👋
 
 <img src="https://user-images.githubusercontent.com/74038190/238353480-219bcc70-f5dc-466b-9a60-29653d8e8433.gif" alt="مطور" width="300"/>
 
@@ -25,9 +25,11 @@ yunes.dev | yunesdev | Yunes Alshrmani | مطور موبايل
 
 ## 🔷 نبذة عني
 
-أنا **مهندس برمجيات** بخبرة تزيد عن **4 سنوات** في تطوير تطبيقات الويب والموبايل والأنظمة المؤسسية عبر مجالات متعددة — من التجارة الإلكترونية والأنظمة المالية وERP، إلى إدارة علاقات العملاء (CRM)، التعليم، وأنظمة التتبع واللوجستيات. أعمل حالياً في **[الوعي الرقمي](https://www.dawitsa.com/)** حيث أطوّر أنظمة مالية ووحدات POS ومنصات تجارة إلكترونية.
+أنا **يونس الشرماني**، المعروف باسم **Yunes Dev**، **مهندس برمجيات** بخبرة **5 سنوات** في تطوير تطبيقات الويب والموبايل والأنظمة المؤسسية عبر مجالات متعددة — من التجارة الإلكترونية والأنظمة المالية وERP، إلى إدارة علاقات العملاء (CRM)، التعليم، وأنظمة التتبع واللوجستيات. أعمل حالياً في **[الوعي الرقمي](https://www.dawitsa.com/)** حيث أطوّر أنظمة مالية ووحدات POS ومنصات تجارة إلكترونية.
 
-أحمل **بكالوريوس تقنية معلومات** من جامعة الجزيرة. أتقن **تحليل وتصميم الأنظمة وإعداد الخطط التقنية**، وأدمج **تقنيات الذكاء الاصطناعي** في الأنظمة لبناء حلول موثوقة قابلة للتوسع.
+أحمل **بكالوريوس تقنية معلومات** من جامعة الجزيرة. أتقن **تحليل وتصميم الأنظمة وإعداد الخطط التقنية**، وأدمج **تقنيات الذكاء الاصطناعي** في الأنظمة لبناء حلول موثوقة قابلة للتوسع. كما أقود الفرق البرمجية وأوجّه المطورين من الفكرة حتى الإطلاق.
+
+تعرّف عليّ أكثر: **[من هو يونس الشرماني؟](https://yunes.dev/ar/about/)**
 
 ## 🔷 مجالات خبرتي
 
@@ -167,7 +169,7 @@ yunes.dev | yunesdev | Yunes Alshrmani | مطور موبايل
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yunes-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yunes-al-shrmani)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yunes-dev)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yunes.al.dev@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yunes.dev/)
 

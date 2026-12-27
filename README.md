@@ -14,7 +14,7 @@ yunes.dev | yunesdev | Yunes Alshrmani | يونس الشرمانى
 
 <div align="center">
   
-# Hi, I'm Yunes Al-Shrmani 👋
+# Hi, I'm Yunes Al-Shrmani (يونس الشرماني) 👋
 
 <img src="https://user-images.githubusercontent.com/74038190/238353480-219bcc70-f5dc-466b-9a60-29653d8e8433.gif" alt="Developer" width="300"/>
 
@@ -26,9 +26,11 @@ yunes.dev | yunesdev | Yunes Alshrmani | يونس الشرمانى
 
 ## 🔷 About Me
 
-I'm a **Software Engineer** with **4+ years of experience** building web, mobile, and enterprise applications across multiple domains — from e-commerce, financial systems, and ERP, to CRM, education (LMS), and tracking & logistics systems. I currently work at **[Digital Awareness](https://www.dawitsa.com/)**, where I develop financial systems, POS modules, and e-commerce platforms.
+I'm **Yunes Al-Shrmani**, also known as **Yunes Dev**, a **Software Engineer** with **5 years of experience** building web, mobile, and enterprise applications across multiple domains — from e-commerce, financial systems, and ERP, to CRM, education (LMS), and tracking & logistics systems. I currently work at **[Digital Awareness](https://www.dawitsa.com/)**, where I develop financial systems, POS modules, and e-commerce platforms.
 
-I hold a **Bachelor's degree in Information Technology** from Al-Jazeera University. I'm skilled in **system analysis, design, and technical planning**, and I integrate **AI technologies** into systems to build reliable, scalable solutions.
+I hold a **Bachelor's degree in Information Technology** from Al-Jazeera University. I'm skilled in **system analysis, design, and technical planning**, and I integrate **AI technologies** into systems to build reliable, scalable solutions. I also lead software teams and guide developers from idea to launch.
+
+More about me: **[Who is Yunes Al-Shrmani?](https://yunes.dev/about/)**
 
 ## 🔷 My Expertise
 
@@ -168,7 +170,7 @@ I strive to excel in software development through:
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yunes-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yunes-al-shrmani)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yunes-dev)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yunes.al.dev@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yunes.dev/)
 
